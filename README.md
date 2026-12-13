@@ -15,12 +15,15 @@ Verileriniz bilgisayarınızdan çıkmaz.
 - Yönetici izni istemez; program kendi kullanıcı klasörünüze kurulur.
 - Program ücretsizdir. İleride yeni sürümlerde bazı özellikler ücretli olabilir.
 
-### "Windows bilgisayarınızı korudu" uyarısı
+### "Windows kişisel bilgisayarınızı korudu" uyarısı
 
-Program henüz bir kod imzalama sertifikasıyla imzalanmadığı için Windows ilk açılışta mavi bir uyarı gösterebilir.
-Programı çalıştırmak için **Ek bilgi → Yine de çalıştır**'a tıklayın. Bu uyarı programın zararlı olduğu anlamına
-gelmez; Windows'un yeni ve henüz yaygınlaşmamış programlar için gösterdiği bir uyarıdır. İndirdiğiniz dosyanın bu
-sayfadan geldiğinden emin olun.
+Program henüz bir kod imzalama sertifikasıyla imzalanmadığı için Windows kurulum dosyasını ilk açtığınızda bir uyarı
+gösterebilir. Bu uyarı programın zararlı olduğu anlamına gelmez; Windows'un yeni ve henüz yaygınlaşmamış programlar
+için gösterdiği bir uyarıdır. İndirdiğiniz dosyanın bu sayfadan geldiğinden emin olun.
+
+| 1. **Ek bilgi**'ye tıklayın | 2. **Yine de çalıştır**'a tıklayın |
+|---|---|
+| ![SmartScreen uyarısı](ekran/smartscreen-1.png) | ![Yine de çalıştır](ekran/smartscreen-2.png) |
 
 ## ✨ Neler yapabilirsiniz?
 
@@ -81,7 +84,8 @@ computer.
 
 **"Windows protected your PC":** the program is not yet signed with a code-signing certificate, so Windows may show
 a blue warning on first launch. Click **More info → Run anyway**. This does not mean the program is harmful; Windows
-shows it for new programs that are not yet widely used. Make sure the file you downloaded comes from this page.
+shows it for new programs that are not yet widely used. Make sure the file you downloaded comes from this page. See the two
+screenshots in the Turkish section above.
 
 ### ✨ Features
 
