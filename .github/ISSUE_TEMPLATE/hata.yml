@@ -1,0 +1,43 @@
+name: "🐞 Hata bildirimi / Bug report"
+description: "Program beklenmedik davrandı ya da kapandı / The program misbehaved or crashed"
+labels: ["hata"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Teşekkürler! **Kişisel ya da gizli veri, parola veya API anahtarı paylaşmayın**; bu sayfa herkese açıktır.
+        Thanks! **Do not share personal or confidential data, passwords or API keys**; this page is public.
+  - type: input
+    id: surum
+    attributes:
+      label: "Sürüm / Version"
+      description: "ℹ️ Hakkında bölümünde yazar / Shown in ℹ️ About"
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: ne_oldu
+    attributes:
+      label: "Ne oldu? / What happened?"
+      description: "Hangi sayfada, hangi adımda? Ekranda çıkan hata mesajı. / Which page and step? The error message shown."
+    validations:
+      required: true
+  - type: textarea
+    id: adimlar
+    attributes:
+      label: "Nasıl tekrarlanır? / Steps to reproduce"
+      placeholder: |
+        1. Veri sayfasında örnek satış verisini açtım
+        2. Temizlik → ...
+  - type: textarea
+    id: gunluk
+    attributes:
+      label: "Günlük dosyası (isteğe bağlı) / Log file (optional)"
+      description: |
+        ℹ️ Hakkında → **Günlük dosyasını kaydet** ile kaydedip buraya sürükleyebilirsiniz. Günlükte verinizin içeriği
+        yer almaz. / Save it via ℹ️ About → **Save log file** and drag it here. The log does not contain your data.
+  - type: input
+    id: windows
+    attributes:
+      label: "Windows sürümü / Windows version"
+      placeholder: "Windows 11"

@@ -1,0 +1,20 @@
+name: "💡 Öneri / Feature request"
+description: "Yeni bir özellik ya da iyileştirme önerin / Suggest a new feature or improvement"
+labels: ["öneri"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Kişisel ya da gizli veri paylaşmayın**; bu sayfa herkese açıktır.
+        **Do not share personal or confidential data**; this page is public.
+  - type: textarea
+    id: ihtiyac
+    attributes:
+      label: "Ne yapmak istiyorsunuz? / What do you want to do?"
+      description: "Hangi işi kolaylaştırmalı? Örnek bir senaryo yazın. / Which task should it make easier? Describe an example."
+    validations:
+      required: true
+  - type: textarea
+    id: simdi
+    attributes:
+      label: "Şu an nasıl yapıyorsunuz? / How do you do it today?"
